@@ -10,3 +10,6 @@ The initial 68 records were transcribed from A, H, I and selected K entries in t
 
 
 Dataset expansion note (release 0.5.0): 250 additional headwords were transcribed or paraphrased from N, O and P sections (printed pages 127–160) of the same 1906 dictionary. These remain historical attestations pending contemporary speaker review.
+
+
+Dataset expansion note (release 0.6.0): 250 additional headwords were transcribed or paraphrased from the continuation of P and R sections (printed pages 161–172) of U. Nissor Singh's 1906 dictionary. Entries remain historical attestations pending contemporary Khasi speaker review.
