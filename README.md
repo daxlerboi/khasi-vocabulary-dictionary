@@ -11,15 +11,15 @@ size_categories:
 
 # Khasi Vocabulary and Dictionary Dataset
 
-An expanding, source-attributed Khasi–English lexical resource containing **2,500 historical dictionary records**. It is designed for lexical lookup, vocabulary research, and retrieval support for Khasi language/NLP projects.
+An expanding, source-attributed Khasi–English lexical resource containing **2,750 historical dictionary records**. It is designed for lexical lookup, vocabulary research, and retrieval support for Khasi language/NLP projects.
 
-**This is not a complete or fully speaker-validated modern dictionary.** All 2,500 records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
+**This is not a complete or fully speaker-validated modern dictionary.** All 2,750 records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
 
 ## Current release
 
-**Release 1.1.0 — 2,500 source-attested records (KVD0001–KVD2500).**
+**Release 1.2.0 — 2,750 source-attested records (KVD0001–KVD2750).**
 
-The latest 250-record expansion, KVD2251–KVD2500, continues from **Speh** through **Talu**, covering entries on printed pages 211–219 of U. Nissor Singh's 1906 *Khasi-English Dictionary*. OCR uncertainties and scan/transcription differences are retained in record notes.
+The latest 250-record expansion, KVD2501–KVD2750, continues from **Talû** through **Thung**, covering printed pages 219–229 of U. Nissor Singh's 1906 *Khasi-English Dictionary*. OCR uncertainties and transcription differences are retained in record notes. The repository validation report now distinguishes exact repeated written headwords from accent/punctuation-normalised collisions; collisions are not automatically deleted.
 
 ## Files
 
