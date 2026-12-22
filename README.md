@@ -2,7 +2,6 @@
 language:
 - kha
 - en
-license: cc-by-4.0
 task_categories:
 - text-classification
 - text-retrieval
@@ -15,7 +14,7 @@ size_categories:
 
 An expanding, source-attributed Khasi–English lexical resource. **Phase-one collection target: up to 2,000 lexical records**, with continued expansion possible beyond that. The project records Khasi headwords, English glosses, grammatical labels, examples when supported by sources, spelling variants, dialect information, and provenance.
 
-**This is an initial research release, not a complete or fully speaker-validated dictionary.** The current records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
+**This is a research dataset, not a complete or fully speaker-validated dictionary.** The current records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
 
 ## Files
 
@@ -56,7 +55,7 @@ Do not infer example sentences, dialect labels, or spelling variants. Use null/e
 
 No blanket reuse licence is asserted in this initial release. Check the rights and terms of each source before redistribution or substantial reuse; add an explicit dataset licence after reviewing source rights and deciding how community contributions will be licensed.
 
-The initial lexical entries are based on U. Nissor Singh's 1906 *Khasi-English Dictionary*, a historical source. The source register links to the digitised text. Modern standard and regional vocabulary resources are listed for future cross-checking. Always check source terms and reuse conditions before importing substantial material from newer publications.
+The current lexical entries are based on U. Nissor Singh's 1906 *Khasi-English Dictionary*, a historical source. The source register links to the digitised text. Modern standard and regional vocabulary resources are listed for future cross-checking. Always check source terms and reuse conditions before importing substantial material from newer publications.
 
 ## Intended uses
 
@@ -76,4 +75,4 @@ Please submit corrections with the proposed form, meaning, part of speech, diale
 
 **Phase-one target: up to 2,000 lexical records.** This is a collection target, not a claim that 2,000 verified records already exist.
 
-Initial seed: 68 source-attested records. The next releases will expand the inventory in reviewed batches. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
+Current release: **250 source-attested records** (68 initial records plus 182 additions from the A–B sections of the 1906 dictionary). All remain marked for modern review. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
