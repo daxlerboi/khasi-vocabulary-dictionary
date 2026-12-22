@@ -13,3 +13,6 @@ Dataset expansion note (release 0.5.0): 250 additional headwords were transcribe
 
 
 Dataset expansion note (release 0.6.0): 250 additional headwords were transcribed or paraphrased from the continuation of P and R sections (printed pages 161–172) of U. Nissor Singh's 1906 dictionary. Entries remain historical attestations pending contemporary Khasi speaker review.
+
+
+Dataset expansion note (release 0.7.0): 250 additional headwords were transcribed or paraphrased from R and S sections (printed pages 171–181) of U. Nissor Singh's 1906 dictionary. Entries remain historical attestations pending contemporary Khasi speaker review.
