@@ -1,9 +1,10 @@
 {
-  "release": "1.0.0",
-  "records_total": 2250,
-  "unique_ids": 2250,
+  "release": "1.1.0",
+  "records_total": 2500,
+  "unique_ids": 2500,
   "duplicate_headwords": [
-    "Sien"
+    "Sien",
+    "Suit"
   ],
   "required_fields_checked": [
     "id",
@@ -17,15 +18,23 @@
   "examples_added": 0,
   "speaker_verified_records": 0,
   "status_counts": {
-    "source_attested_needs_modern_review": 2250
+    "source_attested_needs_modern_review": 2500
+  },
+  "latest_batch": {
+    "range": "KVD2251–KVD2500",
+    "count": 250,
+    "headword_start": "Speh",
+    "headword_end": "Talu",
+    "printed_pages": "211–219",
+    "source": "U. Nissor Singh, Khasi-English Dictionary (1906)",
+    "scan_pages": "https://wikisource.org/wiki/Page:Khasi-English_dictionary_(IA_khasienglishdict00singrich).pdf/226 through /233"
   },
   "known_limitations": [
     "All records are historical dictionary attestations and need contemporary Khasi speaker review.",
-    "The latest 250 records (KVD2001–KVD2250) were transcribed from the Internet Archive OCR text of U. Nissor Singh's 1906 dictionary, printed pages 201–211; OCR spellings and glosses require page-scan and speaker review.",
-    "Some headwords are OCR-uncertain or preserve source abbreviations, suffix entries, and cross-references; consult the page scans before treating them as canonical spellings.",
+    "The latest 250 records KVD2251–KVD2500 were transcribed from the 1906 dictionary OCR and checked against available page transcriptions/scans for printed pages 211–219; OCR and accent/spelling uncertainties are retained in notes.",
+    "Some headwords preserve historical orthography, grammatical abbreviations, cross-references, or uncertain OCR readings; check scans and contemporary speakers before treating them as canonical.",
     "Modern spelling, frequency, meanings and grammatical labels need contemporary review.",
-    "Example fields remain null until sourced or speaker-validated.",
-    "Dialect and regional labels are not assigned without evidence.",
+    "Example fields remain null until sourced or speaker-validated; dialect labels are not assigned without evidence.",
     "No blanket dataset reuse licence is asserted; source-specific rights and reuse conditions require review."
   ],
   "checked_at": "2026-12-22"
