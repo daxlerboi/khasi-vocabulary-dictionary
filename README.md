@@ -18,7 +18,7 @@ An expanding, source-attributed Khasi–English lexical resource. **Phase-one co
 
 ## Current release
 
-**1,500 source-attested records** are included in this release (1,250 previous records plus 250 additional R/S-section entries from the 1906 dictionary). The collection remains pending contemporary Khasi speaker review.
+**1,750 source-attested records** are included in this release (1,500 previous records plus 250 additional S-section entries from the 1906 dictionary). The collection remains pending contemporary Khasi speaker review.
 
 ## Files
 
