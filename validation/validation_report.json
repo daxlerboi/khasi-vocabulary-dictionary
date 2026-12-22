@@ -1,0 +1,28 @@
+{
+  "release": "0.1.0",
+  "records_total": 68,
+  "unique_ids": 68,
+  "duplicate_headwords": [],
+  "required_fields_checked": [
+    "id",
+    "khasi_word",
+    "english_meaning",
+    "part_of_speech",
+    "source_ids",
+    "verification_status"
+  ],
+  "all_records_have_source": true,
+  "examples_added": 0,
+  "speaker_verified_records": 0,
+  "status_counts": {
+    "source_attested_needs_modern_review": 68
+  },
+  "known_limitations": [
+    "Initial seed is based primarily on a historical 1906 dictionary.",
+    "Modern spelling, frequency, meanings and grammatical labels need contemporary review.",
+    "Example sentences are not fabricated; fields remain null until sourced or speaker-validated.",
+    "Dialect and regional labels are not assigned without evidence.",
+    "This is a seed release, not an exhaustive dictionary."
+  ],
+  "checked_at": "2026-12-22"
+}
