@@ -79,4 +79,4 @@ Please submit corrections with the proposed form, meaning, part of speech, diale
 
 **Phase-one target: up to 2,000 lexical records.** This is a collection target, not a claim that 2,000 verified records already exist.
 
-Current release: **1,250 source-attested records** (68 initial records, 182 A–B additions, 250 further B/K additions, 250 L additions, 250 N/O/P additions, and 250 P/R additions from the 1906 dictionary). All remain marked for modern review. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
+Current release: **1,750 source-attested records**. The latest 250-record batch adds S-section entries from U. Nissor Singh's 1906 dictionary (printed pages 181–189). All 1,750 records remain marked for contemporary Khasi speaker review; none are currently speaker-verified. Entries retain provenance and an explicit verification status; no unsupported examples or invented dialect labels are added.
