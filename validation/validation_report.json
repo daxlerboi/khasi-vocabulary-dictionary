@@ -1,10 +1,44 @@
 {
-  "release": "1.1.0",
-  "records_total": 2500,
-  "unique_ids": 2500,
+  "release": "1.2.0",
+  "records_total": 2750,
+  "unique_ids": 2750,
   "duplicate_headwords": [
-    "Sien",
-    "Suit"
+    {
+      "headword": "Siar",
+      "records": [
+        "KVD2013",
+        "KVD2014"
+      ],
+      "meanings": [
+        "to sharpen a daw or knife with a small hone; treachery between members of the same clan or house",
+        "gold"
+      ],
+      "assessment": "same written headword, different source meanings; retain pending source review"
+    },
+    {
+      "headword": "Sien",
+      "records": [
+        "KVD2043",
+        "KVD2044"
+      ],
+      "meanings": [
+        "to adorn; to deck; to put on as a flower",
+        "time"
+      ],
+      "assessment": "same written headword, different source meanings; retain pending source review"
+    },
+    {
+      "headword": "Suit",
+      "records": [
+        "KVD2319",
+        "KVD2321"
+      ],
+      "meanings": [
+        "to pour as a libation; to gild.",
+        "to pour some water into the fire in order to put it out."
+      ],
+      "assessment": "same written headword, different source meanings; retain pending source review"
+    }
   ],
   "required_fields_checked": [
     "id",
@@ -21,13 +55,14 @@
     "source_attested_needs_modern_review": 2500
   },
   "latest_batch": {
-    "range": "KVD2251–KVD2500",
+    "range": "KVD2501–KVD2750",
     "count": 250,
-    "headword_start": "Speh",
-    "headword_end": "Talu",
-    "printed_pages": "211–219",
+    "headword_start": "Talû",
+    "headword_end": "Thung",
+    "printed_pages": "219–229",
     "source": "U. Nissor Singh, Khasi-English Dictionary (1906)",
-    "scan_pages": "https://wikisource.org/wiki/Page:Khasi-English_dictionary_(IA_khasienglishdict00singrich).pdf/226 through /233"
+    "scan_pages": "https://wikisource.org/wiki/Page:Khasi-English_dictionary_(IA_khasienglishdict00singrich).pdf/233 through /243",
+    "limitations": "Consecutive printed headwords immediately after Talu (sugarcane), starting Talû (blunt), through Thung. Internet Archive OCR was compared with page-specific Wikisource transcriptions of the same 1906 scans (printed pages 219–229). These transcriptions are not claimed to be independently proofread; direct visual inspection of page images was not available. Accents follow the page transcriptions; remaining specific ambiguities are noted. Separately printed brace-linked variants count as separate headwords; multiple senses within one entry and embedded phrases do not. Borrowing footnote signs * and ‡ are described in notes rather than treated as headword letters. Status throughout: source_attested_needs_modern_review; no contemporary speaker validation is claimed."
   },
   "known_limitations": [
     "All records are historical dictionary attestations and need contemporary Khasi speaker review.",
@@ -35,7 +70,734 @@
     "Some headwords preserve historical orthography, grammatical abbreviations, cross-references, or uncertain OCR readings; check scans and contemporary speakers before treating them as canonical.",
     "Modern spelling, frequency, meanings and grammatical labels need contemporary review.",
     "Example fields remain null until sourced or speaker-validated; dialect labels are not assigned without evidence.",
-    "No blanket dataset reuse licence is asserted; source-specific rights and reuse conditions require review."
+    "No blanket dataset reuse licence is asserted; source-specific rights and reuse conditions require review.",
+    "The 34? accent/punctuation-normalised collisions are reported separately and must not be treated as automatic duplicates; review the record-level audit before any removal.",
+    "KVD2501–KVD2750 were compared with OCR and page-specific Wikisource transcriptions; direct visual inspection of page images was not available for this batch."
   ],
-  "checked_at": "2026-12-22"
+  "checked_at": "2026-12-22",
+  "duplicate_audit": {
+    "method": "Unicode NFKD; remove combining diacritics; lowercase; replace punctuation with spaces; collapse whitespace.",
+    "normalized_collision_group_count": 44,
+    "records_in_normalized_collision_groups": 91,
+    "normalized_collisions": [
+      {
+        "normalized_headword": "ba",
+        "records": [
+          {
+            "id": "KVD0171",
+            "headword": "Ba",
+            "meaning": "that; for; since; also a grammatical prefix and relative-pronoun suffix"
+          },
+          {
+            "id": "KVD0172",
+            "headword": "'bâ",
+            "meaning": "paddy; rice in the husk (abbreviation of kba)"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "ban",
+        "records": [
+          {
+            "id": "KVD0246",
+            "headword": "Bàn",
+            "meaning": "to press upon; treat cruelly; oppress"
+          },
+          {
+            "id": "KVD0247",
+            "headword": "Bán",
+            "meaning": "dam; bund"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "brai",
+        "records": [
+          {
+            "id": "KVD0300",
+            "headword": "Brái",
+            "meaning": "to like; to be fond of; also a kind of white mongoose"
+          },
+          {
+            "id": "KVD0301",
+            "headword": "Brài",
+            "meaning": "asunder, said of a snapped string"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "bun",
+        "records": [
+          {
+            "id": "KVD0382",
+            "headword": "Bún",
+            "meaning": "many; much"
+          },
+          {
+            "id": "KVD0383",
+            "headword": "Bùn",
+            "meaning": "burnt turf used for manure"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "bur",
+        "records": [
+          {
+            "id": "KVD0387",
+            "headword": "Búr",
+            "meaning": "to creep or catch, like fire spreading between grassy plots"
+          },
+          {
+            "id": "KVD0388",
+            "headword": "Bùr",
+            "meaning": "a raft"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "kain",
+        "records": [
+          {
+            "id": "KVD0479",
+            "headword": "Kâin",
+            "meaning": "a tree whose bark causes skin eruptions"
+          },
+          {
+            "id": "KVD0480",
+            "headword": "'kâin",
+            "meaning": "a fly (abbreviation of skain)"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "kam",
+        "records": [
+          {
+            "id": "KVD0489",
+            "headword": "Kam",
+            "meaning": "work; necessity; need; to claim"
+          },
+          {
+            "id": "KVD0490",
+            "headword": "Kám",
+            "meaning": "to stride; pass over"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "len",
+        "records": [
+          {
+            "id": "KVD0635",
+            "headword": "Len",
+            "meaning": "v. to deny."
+          },
+          {
+            "id": "KVD0636",
+            "headword": "ʼlen",
+            "meaning": "u, n. ( abbrev. of u thlen), a big snake;"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "li",
+        "records": [
+          {
+            "id": "KVD0663",
+            "headword": "Li",
+            "meaning": "adv. like the smell of a fish (used with iw = smell)."
+          },
+          {
+            "id": "KVD0664",
+            "headword": "ʼli",
+            "meaning": "( abbrev. of dohthli), n. a small fish, (as, ʼli jarang, ʼli siaw, ʼli por)."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "liang",
+        "records": [
+          {
+            "id": "KVD0666",
+            "headword": "Liang",
+            "meaning": "ka, n. side, party."
+          },
+          {
+            "id": "KVD0667",
+            "headword": "ʼliang",
+            "meaning": "( abbrev. of pliang), ka, n. a plate."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "lieng",
+        "records": [
+          {
+            "id": "KVD0681",
+            "headword": "Lieng",
+            "meaning": "ka, n, a boat, a ship, a canoe."
+          },
+          {
+            "id": "KVD0682",
+            "headword": "ʼlieng",
+            "meaning": "( contr. of khlieng), n. a kite."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "lor",
+        "records": [
+          {
+            "id": "KVD0727",
+            "headword": "Lór",
+            "meaning": "ka, n. the surface, external part."
+          },
+          {
+            "id": "KVD0728",
+            "headword": "ʼlor",
+            "meaning": "(suffix)=prematurely (as, kha lor =abortion)."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "nam",
+        "records": [
+          {
+            "id": "KVD0787",
+            "headword": "Nám",
+            "meaning": "ka, n. fame, reputation;— v. to portend (used with \"ka tyngab\"=a crow); to be spoken well of by the people (as, ki la nám baroh ia ka jingbha jong u); to request earnestly, to supplicate (as, u la nám u la ud ka bym lah ba'n ong ha nga haduh ba nga la sngewsynei ia u); tangnám, phr. nominally,"
+          },
+          {
+            "id": "KVD0788",
+            "headword": "ʼnám",
+            "meaning": "( abbrev. of snám), ka, n. blood."
+          },
+          {
+            "id": "KVD0789",
+            "headword": "ʼnàm",
+            "meaning": "( abbrev. of khnam), u, n. an arrow."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "ne",
+        "records": [
+          {
+            "id": "KVD0826",
+            "headword": "Ne",
+            "meaning": "conj. or."
+          },
+          {
+            "id": "KVD0827",
+            "headword": "Nê",
+            "meaning": "( an enclitic word) = or thereabouts; (as, wallam kumba 20 sér nê u riwhadem)— ka, n. Something or some article understood between the speakers."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "nia",
+        "records": [
+          {
+            "id": "KVD0842",
+            "headword": "Nia",
+            "meaning": "ka, n. reason, argument."
+          },
+          {
+            "id": "KVD0843",
+            "headword": "Ñia",
+            "meaning": "n. wife of an uncle on the mother's side."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "pa",
+        "records": [
+          {
+            "id": "KVD0965",
+            "headword": "Pa",
+            "meaning": "i, n. father."
+          },
+          {
+            "id": "KVD0966",
+            "headword": "-Pa",
+            "meaning": "— a repeating particle, as in the word leh pa-leh=to continue to do."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "pun",
+        "records": [
+          {
+            "id": "KVD1103",
+            "headword": "Pún",
+            "meaning": "to pave, to bridge over"
+          },
+          {
+            "id": "KVD1104",
+            "headword": "Pun",
+            "meaning": "to gestate, to conceive, to be with child"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "pynban",
+        "records": [
+          {
+            "id": "KVD1143",
+            "headword": "Pynbàn",
+            "meaning": "still, nevertheless"
+          },
+          {
+            "id": "KVD1144",
+            "headword": "Pynban",
+            "meaning": "to add to, to give more;— ad. nevertheless, still but"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "ram",
+        "records": [
+          {
+            "id": "KVD1232",
+            "headword": "Ràm",
+            "meaning": "a debt"
+          },
+          {
+            "id": "KVD1233",
+            "headword": "Rám",
+            "meaning": "a jungle which has been cleared for jhum cultivation"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sain",
+        "records": [
+          {
+            "id": "KVD1519",
+            "headword": "Saiñ",
+            "meaning": "to melt, to smelt"
+          },
+          {
+            "id": "KVD1520",
+            "headword": "Sâiñ",
+            "meaning": "to burn a part of grass so as to clear a fire-line; to please"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sam",
+        "records": [
+          {
+            "id": "KVD1545",
+            "headword": "Sâm",
+            "meaning": "to divide, to share"
+          },
+          {
+            "id": "KVD1546",
+            "headword": "Sàm",
+            "meaning": "to bore, to pierce; ( prefix) to feel inclined, to feel a desire (as, in sàm-thiah, sàm-khyndew)"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "seh",
+        "records": [
+          {
+            "id": "KVD1651",
+            "headword": "ʼseh",
+            "meaning": "pine-wood"
+          },
+          {
+            "id": "KVD1652",
+            "headword": "Seh",
+            "meaning": "a word used to complete a statement or to soften an expression; as, \"kam long kumta mo seh? ai seh kato ka tari.\""
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sngap",
+        "records": [
+          {
+            "id": "KVD1670",
+            "headword": "Sngap",
+            "meaning": "to listen, to hear"
+          },
+          {
+            "id": "KVD1671",
+            "headword": "Sngâp",
+            "meaning": "a gill, a barb"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sha",
+        "records": [
+          {
+            "id": "KVD1706",
+            "headword": "Sha",
+            "meaning": "to, towards;— u, n. tea"
+          },
+          {
+            "id": "KVD1707",
+            "headword": "sha?",
+            "meaning": "( abbrev. of shisha)=really? is it so?"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "siar",
+        "records": [
+          {
+            "id": "KVD2013",
+            "headword": "Siar",
+            "meaning": "to sharpen a daw or knife with a small hone; treachery between members of the same clan or house"
+          },
+          {
+            "id": "KVD2014",
+            "headword": "siar",
+            "meaning": "gold"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sien",
+        "records": [
+          {
+            "id": "KVD2043",
+            "headword": "Sien",
+            "meaning": "to adorn; to deck; to put on as a flower"
+          },
+          {
+            "id": "KVD2044",
+            "headword": "Sien",
+            "meaning": "time"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "slew",
+        "records": [
+          {
+            "id": "KVD2047",
+            "headword": "'slew",
+            "meaning": "a grandchild"
+          },
+          {
+            "id": "KVD2099",
+            "headword": "Slew",
+            "meaning": "a palm tree whose leaves are used for making leaf umbrellas"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sing",
+        "records": [
+          {
+            "id": "KVD2051",
+            "headword": "Sing",
+            "meaning": "a lion"
+          },
+          {
+            "id": "KVD2053",
+            "headword": "'sing",
+            "meaning": "a drum"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "suit",
+        "records": [
+          {
+            "id": "KVD2319",
+            "headword": "Suit",
+            "meaning": "to pour as a libation; to gild."
+          },
+          {
+            "id": "KVD2320",
+            "headword": "ʼsuit",
+            "meaning": "(abbrev. of \"ksuit\"), matter from a sore or wound; pus."
+          },
+          {
+            "id": "KVD2321",
+            "headword": "Suit",
+            "meaning": "to pour some water into the fire in order to put it out."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sum",
+        "records": [
+          {
+            "id": "KVD2328",
+            "headword": "Sum",
+            "meaning": "to bathe."
+          },
+          {
+            "id": "KVD2329",
+            "headword": "Súm",
+            "meaning": "to spear, to lance, to hurl."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sur",
+        "records": [
+          {
+            "id": "KVD2336",
+            "headword": "Sur",
+            "meaning": "tune, voice, sound"
+          },
+          {
+            "id": "KVD2337",
+            "headword": "sùr",
+            "meaning": "to blow the nose"
+          },
+          {
+            "id": "KVD2338",
+            "headword": "Súr",
+            "meaning": "to stitch the mouth of a sack."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "sut",
+        "records": [
+          {
+            "id": "KVD2347",
+            "headword": "Sut",
+            "meaning": "interest."
+          },
+          {
+            "id": "KVD2348",
+            "headword": "Sút",
+            "meaning": "to pull gently; to drag."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tang",
+        "records": [
+          {
+            "id": "KVD2464",
+            "headword": "Tang",
+            "meaning": "only; to make a finish of the plaiting of wicker-baskets or nets; to measure or heap up grain as much as a measuring basket can contain and holding one hand to support the grain."
+          },
+          {
+            "id": "KVD2465",
+            "headword": "ʼtang",
+            "meaning": "(abbrev. of \"ktang\"), a pipe."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tain tain",
+        "records": [
+          {
+            "id": "KVD2485",
+            "headword": "Tàiñ-tàiñ",
+            "meaning": "loudly."
+          },
+          {
+            "id": "KVD2486",
+            "headword": "Táiñ-táiñ",
+            "meaning": "elastic."
+          }
+        ]
+      },
+      {
+        "normalized_headword": "talu",
+        "records": [
+          {
+            "id": "KVD2500",
+            "headword": "Talu",
+            "meaning": "a sugarcane."
+          },
+          {
+            "id": "KVD2501",
+            "headword": "Talû",
+            "meaning": "blunt"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tam",
+        "records": [
+          {
+            "id": "KVD2503",
+            "headword": "Tám",
+            "meaning": "to pick up, to gather"
+          },
+          {
+            "id": "KVD2504",
+            "headword": "Tam",
+            "meaning": "more, in excess"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tan",
+        "records": [
+          {
+            "id": "KVD2510",
+            "headword": "Tàn",
+            "meaning": "to go and fetch a person, to go and meet a person on the way"
+          },
+          {
+            "id": "KVD2511",
+            "headword": "Tán",
+            "meaning": "to pull, to drag; straitened circumstances, emergency; crisis"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tap",
+        "records": [
+          {
+            "id": "KVD2515",
+            "headword": "Tap",
+            "meaning": "to cover, to screen; a bundle of pán"
+          },
+          {
+            "id": "KVD2516",
+            "headword": "Táp",
+            "meaning": "to overreach, to encroach upon"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tar",
+        "records": [
+          {
+            "id": "KVD2525",
+            "headword": "Tàr",
+            "meaning": "to tear, to rend; scorchingly hot"
+          },
+          {
+            "id": "KVD2526",
+            "headword": "Târ",
+            "meaning": "a wire"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "taw",
+        "records": [
+          {
+            "id": "KVD2535",
+            "headword": "Tâw",
+            "meaning": "to put food into the mouth; a sheet of paper"
+          },
+          {
+            "id": "KVD2536",
+            "headword": "Tàw",
+            "meaning": "intensely (dark)"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tem",
+        "records": [
+          {
+            "id": "KVD2574",
+            "headword": "Tem",
+            "meaning": "to play on a drum or stringed-musical instrument; to extinguish"
+          },
+          {
+            "id": "KVD2575",
+            "headword": "Tém",
+            "meaning": "trailing like a tail"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "than",
+        "records": [
+          {
+            "id": "KVD2614",
+            "headword": "Thàn",
+            "meaning": "too, excessively, unreasonably; in the embedded verbal phrase printed “iaihàn”: not to do a thing when asked because one looks to somebody else to do it"
+          },
+          {
+            "id": "KVD2615",
+            "headword": "Thân",
+            "meaning": "one whole piece of cloth, a thán; to send for"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "thap",
+        "records": [
+          {
+            "id": "KVD2619",
+            "headword": "Thâp",
+            "meaning": "to give a slap; to brush past any object"
+          },
+          {
+            "id": "KVD2620",
+            "headword": "Thàp",
+            "meaning": "to lay in wait, to ambuscade, to waylay, to be on the watch; poisonous"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "thar",
+        "records": [
+          {
+            "id": "KVD2635",
+            "headword": "Thàr",
+            "meaning": "to be pierced with a thistle or prick; to feel hurt"
+          },
+          {
+            "id": "KVD2636",
+            "headword": "Thár",
+            "meaning": "brass plate, a thal"
+          }
+        ]
+      }
+    ],
+    "exact_written_headword_groups": [
+      {
+        "headword": "Siar",
+        "records": [
+          {
+            "id": "KVD2013",
+            "meaning": "to sharpen a daw or knife with a small hone; treachery between members of the same clan or house"
+          },
+          {
+            "id": "KVD2014",
+            "meaning": "gold"
+          }
+        ]
+      },
+      {
+        "headword": "Sien",
+        "records": [
+          {
+            "id": "KVD2043",
+            "meaning": "to adorn; to deck; to put on as a flower"
+          },
+          {
+            "id": "KVD2044",
+            "meaning": "time"
+          }
+        ]
+      },
+      {
+        "headword": "Suit",
+        "records": [
+          {
+            "id": "KVD2319",
+            "meaning": "to pour as a libation; to gild."
+          },
+          {
+            "id": "KVD2321",
+            "meaning": "to pour some water into the fire in order to put it out."
+          }
+        ]
+      }
+    ],
+    "same_normalized_headword_and_meaning_groups": [],
+    "policy": "Do not delete accent/punctuation collisions automatically. Historical accent distinctions, apostrophe-marked abbreviations, prefixes, suffixes, homographs and separate senses may be legitimate. Review against original page scans and contemporary Khasi speakers."
+  }
 }
