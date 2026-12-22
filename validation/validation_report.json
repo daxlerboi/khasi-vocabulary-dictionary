@@ -1,7 +1,7 @@
 {
-  "release": "1.2.0",
-  "records_total": 2750,
-  "unique_ids": 2750,
+  "release": "1.3.0",
+  "records_total": 3000,
+  "unique_ids": 3000,
   "duplicate_headwords": [
     {
       "headword": "Siar",
@@ -13,7 +13,7 @@
         "to sharpen a daw or knife with a small hone; treachery between members of the same clan or house",
         "gold"
       ],
-      "assessment": "same written headword, different source meanings; retain pending source review"
+      "assessment": "same written headword with distinct historical meanings; retained"
     },
     {
       "headword": "Sien",
@@ -25,7 +25,7 @@
         "to adorn; to deck; to put on as a flower",
         "time"
       ],
-      "assessment": "same written headword, different source meanings; retain pending source review"
+      "assessment": "same written headword with distinct historical meanings; retained"
     },
     {
       "headword": "Suit",
@@ -37,7 +37,19 @@
         "to pour as a libation; to gild.",
         "to pour some water into the fire in order to put it out."
       ],
-      "assessment": "same written headword, different source meanings; retain pending source review"
+      "assessment": "same written headword with distinct historical meanings; retained"
+    },
+    {
+      "headword": "Tyngkhúh",
+      "records": [
+        "KVD2457",
+        "KVD2975"
+      ],
+      "meanings": [
+        "to knock the head against.",
+        "to hit or get the head knocked against something"
+      ],
+      "assessment": "same written headword with distinct historical meanings; retained"
     }
   ],
   "required_fields_checked": [
@@ -55,14 +67,13 @@
     "source_attested_needs_modern_review": 2500
   },
   "latest_batch": {
-    "range": "KVD2501–KVD2750",
+    "range": "KVD2751–KVD3000",
     "count": 250,
-    "headword_start": "Talû",
-    "headword_end": "Thung",
-    "printed_pages": "219–229",
+    "headword_start": "Thung baji",
+    "headword_end": "Tyngwoin",
+    "printed_pages": "229–239",
     "source": "U. Nissor Singh, Khasi-English Dictionary (1906)",
-    "scan_pages": "https://wikisource.org/wiki/Page:Khasi-English_dictionary_(IA_khasienglishdict00singrich).pdf/233 through /243",
-    "limitations": "Consecutive printed headwords immediately after Talu (sugarcane), starting Talû (blunt), through Thung. Internet Archive OCR was compared with page-specific Wikisource transcriptions of the same 1906 scans (printed pages 219–229). These transcriptions are not claimed to be independently proofread; direct visual inspection of page images was not available. Accents follow the page transcriptions; remaining specific ambiguities are noted. Separately printed brace-linked variants count as separate headwords; multiple senses within one entry and embedded phrases do not. Borrowing footnote signs * and ‡ are described in notes rather than treated as headword letters. Status throughout: source_attested_needs_modern_review; no contemporary speaker validation is claimed."
+    "limitations": "250 consecutive separately printed headword records immediately after Thung, ending at Tyngwoin (printed p. 239); the next entry is Tylláí. Internet Archive OCR was compared with page-specific Wikisource transcriptions of the same scan. These are source-attested historical transcriptions, not contemporary speaker validation. Scan images were not independently visually collated; accents and apparent typographical anomalies follow the page transcriptions, with uncertainty noted. Parenthetical contextual prefixes are preserved in notes; braced separately printed variants are retained separately with their shared gloss and label. Embedded examples, imitation phrases, and ñiang-tynkhap within the Tyngkhap entry are not counted. Editorial borrowing symbols are not lexical headword characters."
   },
   "known_limitations": [
     "All records are historical dictionary attestations and need contemporary Khasi speaker review.",
@@ -72,13 +83,15 @@
     "Example fields remain null until sourced or speaker-validated; dialect labels are not assigned without evidence.",
     "No blanket dataset reuse licence is asserted; source-specific rights and reuse conditions require review.",
     "The 34? accent/punctuation-normalised collisions are reported separately and must not be treated as automatic duplicates; review the record-level audit before any removal.",
-    "KVD2501–KVD2750 were compared with OCR and page-specific Wikisource transcriptions; direct visual inspection of page images was not available for this batch."
+    "KVD2501–KVD2750 were compared with OCR and page-specific Wikisource transcriptions; direct visual inspection of page images was not available for this batch.",
+    "KVD2751–KVD3000 compared with Internet Archive OCR and page-specific Wikisource transcriptions; direct visual page-image verification was not performed for this batch.",
+    "Accent/punctuation-normalised collisions are reported separately and are not automatically deleted."
   ],
   "checked_at": "2026-12-22",
   "duplicate_audit": {
     "method": "Unicode NFKD; remove combining diacritics; lowercase; replace punctuation with spaces; collapse whitespace.",
-    "normalized_collision_group_count": 44,
-    "records_in_normalized_collision_groups": 91,
+    "normalized_collision_group_count": 50,
+    "records_in_normalized_collision_groups": 103,
     "normalized_collisions": [
       {
         "normalized_headword": "ba",
@@ -576,6 +589,21 @@
         ]
       },
       {
+        "normalized_headword": "tyngkhuh",
+        "records": [
+          {
+            "id": "KVD2457",
+            "headword": "Tyngkhúh",
+            "meaning": "to knock the head against."
+          },
+          {
+            "id": "KVD2975",
+            "headword": "Tyngkhúh",
+            "meaning": "to hit or get the head knocked against something"
+          }
+        ]
+      },
+      {
         "normalized_headword": "tang",
         "records": [
           {
@@ -696,6 +724,21 @@
         ]
       },
       {
+        "normalized_headword": "tej tej",
+        "records": [
+          {
+            "id": "KVD2573",
+            "headword": "Téj-téj",
+            "meaning": "adhesive, like gum"
+          },
+          {
+            "id": "KVD2817",
+            "headword": "Tej-tej",
+            "meaning": "sticky and soft like mud"
+          }
+        ]
+      },
+      {
         "normalized_headword": "tem",
         "records": [
           {
@@ -754,6 +797,66 @@
             "meaning": "brass plate, a thal"
           }
         ]
+      },
+      {
+        "normalized_headword": "thup",
+        "records": [
+          {
+            "id": "KVD2762",
+            "headword": "Thúp",
+            "meaning": "to be reduced in size, to become lean"
+          },
+          {
+            "id": "KVD2763",
+            "headword": "Thup",
+            "meaning": "a regular heap of stones"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tiar",
+        "records": [
+          {
+            "id": "KVD2797",
+            "headword": "Tiar",
+            "meaning": "an instrument, a tool, a weapon, fittings"
+          },
+          {
+            "id": "KVD2798",
+            "headword": "' tiar",
+            "meaning": "a centipede"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tiew",
+        "records": [
+          {
+            "id": "KVD2828",
+            "headword": "Tiew",
+            "meaning": "to boil, to put a cooking vessel over the fire"
+          },
+          {
+            "id": "KVD2829",
+            "headword": "' tiew",
+            "meaning": "a flower"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "tur",
+        "records": [
+          {
+            "id": "KVD2952",
+            "headword": "Tur",
+            "meaning": "to advance; rush; butt"
+          },
+          {
+            "id": "KVD2953",
+            "headword": "' tur",
+            "meaning": "a mouth"
+          }
+        ]
       }
     ],
     "exact_written_headword_groups": [
@@ -795,9 +898,22 @@
             "meaning": "to pour some water into the fire in order to put it out."
           }
         ]
+      },
+      {
+        "headword": "Tyngkhúh",
+        "records": [
+          {
+            "id": "KVD2457",
+            "meaning": "to knock the head against."
+          },
+          {
+            "id": "KVD2975",
+            "meaning": "to hit or get the head knocked against something"
+          }
+        ]
       }
     ],
     "same_normalized_headword_and_meaning_groups": [],
-    "policy": "Do not delete accent/punctuation collisions automatically. Historical accent distinctions, apostrophe-marked abbreviations, prefixes, suffixes, homographs and separate senses may be legitimate. Review against original page scans and contemporary Khasi speakers."
+    "policy": "Do not delete accent/punctuation collisions automatically. Distinctions may be legitimate. Review against original scans and contemporary Khasi speakers."
   }
 }
