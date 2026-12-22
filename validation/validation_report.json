@@ -1,7 +1,7 @@
 {
-  "release": "0.6.0",
-  "records_total": 1250,
-  "unique_ids": 1250,
+  "release": "0.7.0",
+  "records_total": 1500,
+  "unique_ids": 1500,
   "duplicate_headwords": [],
   "required_fields_checked": [
     "id",
@@ -15,13 +15,13 @@
   "examples_added": 0,
   "speaker_verified_records": 0,
   "status_counts": {
-    "source_attested_needs_modern_review": 1250
+    "source_attested_needs_modern_review": 1500
   },
   "known_limitations": [
-    "All records are based on a historical dictionary and need contemporary Khasi speaker review.",
-    "250 records added in this release were transcribed or paraphrased from P and R entries in U. Nissor Singh's 1906 dictionary, printed pages 161–172.",
+    "All records are historical dictionary attestations and need contemporary Khasi speaker review.",
+    "250 records added in this release were transcribed or paraphrased from R and S entries in U. Nissor Singh's 1906 dictionary, printed pages 171–181.",
     "Modern spelling, frequency, meanings and grammatical labels need contemporary review.",
-    "Example sentences are not fabricated; fields remain null until sourced or speaker-validated.",
+    "Example fields remain null until sourced or speaker-validated.",
     "Dialect and regional labels are not assigned without evidence.",
     "No blanket dataset reuse licence is asserted; source-specific rights and reuse conditions require review."
   ],
