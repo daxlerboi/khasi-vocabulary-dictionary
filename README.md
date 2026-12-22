@@ -52,7 +52,9 @@ An expanding, source-attributed Khasi–English lexical resource. The project re
 
 Do not infer example sentences, dialect labels, or spelling variants. Use null/empty values when evidence is unavailable. Keep historical forms distinct from modern forms until their relationship is established.
 
-## Sources and copyright
+## Sources and reuse
+
+No blanket reuse licence is asserted in this initial release. Check the rights and terms of each source before redistribution or substantial reuse; add an explicit dataset licence after reviewing source rights and deciding how community contributions will be licensed.
 
 The initial lexical entries are based on U. Nissor Singh's 1906 *Khasi-English Dictionary*, a historical source. The source register links to the digitised text. Modern standard and regional vocabulary resources are listed for future cross-checking. Always check source terms and reuse conditions before importing substantial material from newer publications.
 
