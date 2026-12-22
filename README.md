@@ -13,7 +13,7 @@ size_categories:
 
 # Khasi Vocabulary and Dictionary Dataset
 
-An expanding, source-attributed Khasi–English lexical resource. The project records Khasi headwords, English glosses, grammatical labels, examples when supported by sources, spelling variants, dialect information, and provenance.
+An expanding, source-attributed Khasi–English lexical resource. **Phase-one collection target: up to 2,000 lexical records**, with continued expansion possible beyond that. The project records Khasi headwords, English glosses, grammatical labels, examples when supported by sources, spelling variants, dialect information, and provenance.
 
 **This is an initial research release, not a complete or fully speaker-validated dictionary.** The current records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
 
@@ -72,6 +72,8 @@ This dataset is not, by itself, a parallel translation corpus or a validated gra
 
 Please submit corrections with the proposed form, meaning, part of speech, dialect/region (if known), source/page or speaker-review details, and permission to share the contribution. Avoid adding personal data without consent.
 
-## Current release
+## Collection target and current release
 
-Initial seed: 68 source-attested records. This number is expected to grow as additional sources are transcribed and entries are reviewed.
+**Phase-one target: up to 2,000 lexical records.** This is a collection target, not a claim that 2,000 verified records already exist.
+
+Initial seed: 68 source-attested records. The next releases will expand the inventory in reviewed batches. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
