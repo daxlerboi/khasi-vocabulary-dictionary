@@ -7,7 +7,7 @@ task_categories:
 - text-retrieval
 pretty_name: Khasi Vocabulary and Dictionary
 size_categories:
-- n<1K
+- 1K<n<10K
 ---
 
 # Khasi Vocabulary and Dictionary Dataset
@@ -75,4 +75,4 @@ Please submit corrections with the proposed form, meaning, part of speech, diale
 
 **Phase-one target: up to 2,000 lexical records.** This is a collection target, not a claim that 2,000 verified records already exist.
 
-Current release: **500 source-attested records** (68 initial records, 182 A–B additions, and 250 further B/K additions from the 1906 dictionary). All remain marked for modern review. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
+Current release: **750 source-attested records** (68 initial records, 182 A–B additions, 250 further B/K additions, and 250 L/M additions from the 1906 dictionary). All remain marked for modern review. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
