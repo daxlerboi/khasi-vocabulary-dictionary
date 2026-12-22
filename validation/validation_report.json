@@ -1,7 +1,7 @@
 {
-  "release": "0.7.0",
-  "records_total": 1500,
-  "unique_ids": 1500,
+  "release": "0.8.0",
+  "records_total": 1750,
+  "unique_ids": 1750,
   "duplicate_headwords": [],
   "required_fields_checked": [
     "id",
@@ -15,11 +15,11 @@
   "examples_added": 0,
   "speaker_verified_records": 0,
   "status_counts": {
-    "source_attested_needs_modern_review": 1500
+    "source_attested_needs_modern_review": 1750
   },
   "known_limitations": [
     "All records are historical dictionary attestations and need contemporary Khasi speaker review.",
-    "250 records added in this release were transcribed or paraphrased from R and S entries in U. Nissor Singh's 1906 dictionary, printed pages 171–181.",
+    "250 records added in this release were transcribed or paraphrased from S entries in U. Nissor Singh's 1906 dictionary, printed pages 182–193.",
     "Modern spelling, frequency, meanings and grammatical labels need contemporary review.",
     "Example fields remain null until sourced or speaker-validated.",
     "Dialect and regional labels are not assigned without evidence.",
