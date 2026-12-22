@@ -75,4 +75,4 @@ Please submit corrections with the proposed form, meaning, part of speech, diale
 
 **Phase-one target: up to 2,000 lexical records.** This is a collection target, not a claim that 2,000 verified records already exist.
 
-Current release: **250 source-attested records** (68 initial records plus 182 additions from the A–B sections of the 1906 dictionary). All remain marked for modern review. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
+Current release: **500 source-attested records** (68 initial records, 182 A–B additions, and 250 further B/K additions from the 1906 dictionary). All remain marked for modern review. Entries will retain provenance and an explicit verification status; no unsupported examples or invented dialect labels will be added.
