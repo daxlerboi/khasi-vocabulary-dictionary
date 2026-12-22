@@ -16,6 +16,10 @@ An expanding, source-attributed Khasi–English lexical resource. **Phase-one co
 
 **This is a research dataset, not a complete or fully speaker-validated dictionary.** The current records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
 
+## Current release
+
+**1,500 source-attested records** are included in this release (1,250 previous records plus 250 additional R/S-section entries from the 1906 dictionary). The collection remains pending contemporary Khasi speaker review.
+
 ## Files
 
 - `data/khasi_vocabulary.jsonl`: primary machine-readable dataset (one JSON object per line).
