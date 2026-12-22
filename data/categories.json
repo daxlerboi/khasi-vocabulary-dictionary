@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "id": "daily_life",
+      "label": "Everyday life",
+      "description": "Common words used in daily activities and conversation."
+    },
+    {
+      "id": "people_family",
+      "label": "People and family",
+      "description": "People, kinship and social relationships."
+    },
+    {
+      "id": "nature",
+      "label": "Nature and environment",
+      "description": "Plants, animals, weather, land and water."
+    },
+    {
+      "id": "food_home",
+      "label": "Food and household",
+      "description": "Food, cooking, tools and household objects."
+    },
+    {
+      "id": "actions",
+      "label": "Actions and verbs",
+      "description": "Actions, movement, processes and states."
+    },
+    {
+      "id": "descriptors",
+      "label": "Descriptive words",
+      "description": "Adjectives and adverbs."
+    },
+    {
+      "id": "grammar",
+      "label": "Grammar and function words",
+      "description": "Pronouns, particles, prepositions, prefixes and suffixes."
+    },
+    {
+      "id": "numbers_time",
+      "label": "Numbers and time",
+      "description": "Numerals, dates, time and measurement."
+    },
+    {
+      "id": "culture",
+      "label": "Culture and traditions",
+      "description": "Cultural, ceremonial and historical terminology."
+    },
+    {
+      "id": "borrowings",
+      "label": "Borrowed and coined vocabulary",
+      "description": "Loanwords, calques and newly coined terms."
+    },
+    {
+      "id": "expressions",
+      "label": "Expressions and phrases",
+      "description": "Idioms, interjections and multiword expressions."
+    }
+  ],
+  "note": "Categories are an editorial framework. Individual records will receive category labels only when supported."
+}
