@@ -12,13 +12,13 @@ size_categories:
 
 # Khasi Vocabulary and Dictionary Dataset
 
-An expanding, source-attributed Khasi–English lexical resource. **Phase-one collection target: up to 2,000 lexical records**, with continued expansion possible beyond that. The project records Khasi headwords, English glosses, grammatical labels, examples when supported by sources, spelling variants, dialect information, and provenance.
+An expanding, source-attributed Khasi–English lexical resource. **Phase-one collection target: 2,250 lexical records**, with continued expansion possible beyond that. The project records Khasi headwords, English glosses, grammatical labels, examples when supported by sources, spelling variants, dialect information, and provenance.
 
-**This is a research dataset, not a complete or fully speaker-validated dictionary.** The current records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
+**This is a research dataset, not a complete or fully speaker-validated dictionary.** The current 2,250 records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
 
 ## Current release
 
-**2,000 source-attested records** are included in this release (1,750 previous records plus 250 additional entries continuing through the S section of the 1906 dictionary). The collection remains pending contemporary Khasi speaker review.
+**2,250 source-attested records** are included in this release (1,750 previous records plus 250 additional entries continuing through the S section of the 1906 dictionary). The collection remains pending contemporary Khasi speaker review.
 
 ## Files
 
@@ -77,6 +77,11 @@ Please submit corrections with the proposed form, meaning, part of speech, diale
 
 ## Collection target and current release
 
-**Phase-one target: up to 2,000 lexical records.** This is a collection target, not a claim that 2,000 verified records already exist.
+**Phase-one target: up to 2,250 lexical records.** This is a collection target, not a claim that 2,250 verified records already exist.
 
-Current release: **2,000 source-attested records** (KVD0001–KVD2000). The latest 250-record batch adds entries continuing from Shalan through the S section, transcribed from the Internet Archive OCR text of U. Nissor Singh's 1906 dictionary (approximately printed pages 189–201). All records remain marked for contemporary Khasi speaker review; none are currently speaker-verified. The latest OCR-derived batch requires page-scan correction before it should be treated as clean transcription. Entries retain provenance and an explicit verification status; no unsupported examples or invented dialect labels are added.
+Current release: **2,250 source-attested records** (KVD0001–KVD2000). The latest 250-record batch adds entries continuing from Shalan through the S section, transcribed from the Internet Archive OCR text of U. Nissor Singh's 1906 dictionary (approximately printed pages 189–201). All records remain marked for contemporary Khasi speaker review; none are currently speaker-verified. The latest OCR-derived batch requires page-scan correction before it should be treated as clean transcription. Entries retain provenance and an explicit verification status; no unsupported examples or invented dialect labels are added.
+
+
+## Latest expansion
+
+Release 1.0.0 contains 2,250 records (KVD0001–KVD2250). The latest 250 entries continue from **Shyrwat** through **Spar**, based on printed pages 201–211 of the 1906 dictionary OCR. OCR uncertainties are recorded in each entry's notes and must be checked against page scans and contemporary Khasi usage.
