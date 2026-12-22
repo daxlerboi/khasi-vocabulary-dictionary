@@ -18,7 +18,7 @@ An expanding, source-attributed Khasi–English lexical resource. **Phase-one co
 
 ## Current release
 
-**1,750 source-attested records** are included in this release (1,500 previous records plus 250 additional S-section entries from the 1906 dictionary). The collection remains pending contemporary Khasi speaker review.
+**2,000 source-attested records** are included in this release (1,750 previous records plus 250 additional entries continuing through the S section of the 1906 dictionary). The collection remains pending contemporary Khasi speaker review.
 
 ## Files
 
@@ -79,4 +79,4 @@ Please submit corrections with the proposed form, meaning, part of speech, diale
 
 **Phase-one target: up to 2,000 lexical records.** This is a collection target, not a claim that 2,000 verified records already exist.
 
-Current release: **1,750 source-attested records**. The latest 250-record batch adds S-section entries from U. Nissor Singh's 1906 dictionary (printed pages 181–189). All 1,750 records remain marked for contemporary Khasi speaker review; none are currently speaker-verified. Entries retain provenance and an explicit verification status; no unsupported examples or invented dialect labels are added.
+Current release: **2,000 source-attested records** (KVD0001–KVD2000). The latest 250-record batch adds entries continuing from Shalan through the S section, transcribed from the Internet Archive OCR text of U. Nissor Singh's 1906 dictionary (approximately printed pages 189–201). All records remain marked for contemporary Khasi speaker review; none are currently speaker-verified. The latest OCR-derived batch requires page-scan correction before it should be treated as clean transcription. Entries retain provenance and an explicit verification status; no unsupported examples or invented dialect labels are added.
