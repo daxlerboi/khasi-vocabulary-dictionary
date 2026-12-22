@@ -6,4 +6,4 @@
 
 ## Extraction note
 
-The initial seed records were transcribed from the A, H, I and selected K entries visible in the digitised 1906 dictionary. Entry locations are recorded by alphabetic section because page-level locators were not consistently captured during this seed pass. Historical definitions are paraphrased or lightly normalised; they are not presented as contemporary speaker-verified definitions.
+The initial 68 records were transcribed from A, H, I and selected K entries in the digitised 1906 dictionary. The next 182 records were transcribed or paraphrased from its A–B sections (printed pages 2–12). Record-level source locations are stored in `source_location`. Historical definitions and orthography are not presented as contemporary speaker-verified forms.
