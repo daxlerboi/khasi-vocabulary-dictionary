@@ -1,7 +1,7 @@
 {
-  "release": "0.1.0",
-  "records_total": 68,
-  "unique_ids": 68,
+  "release": "0.2.0",
+  "records_total": 250,
+  "unique_ids": 250,
   "duplicate_headwords": [],
   "required_fields_checked": [
     "id",
@@ -15,14 +15,15 @@
   "examples_added": 0,
   "speaker_verified_records": 0,
   "status_counts": {
-    "source_attested_needs_modern_review": 68
+    "source_attested_needs_modern_review": 250
   },
   "known_limitations": [
-    "Initial seed is based primarily on a historical 1906 dictionary.",
+    "All records are based on historical sources and need contemporary Khasi speaker review.",
+    "182 records added in this release were transcribed or paraphrased from A–B entries in U. Nissor Singh's 1906 dictionary.",
     "Modern spelling, frequency, meanings and grammatical labels need contemporary review.",
     "Example sentences are not fabricated; fields remain null until sourced or speaker-validated.",
     "Dialect and regional labels are not assigned without evidence.",
-    "This is a seed release, not an exhaustive dictionary."
+    "No blanket dataset reuse licence is asserted; source-specific rights and reuse conditions require review."
   ],
   "checked_at": "2026-12-22"
 }
