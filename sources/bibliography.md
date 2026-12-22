@@ -6,4 +6,4 @@
 
 ## Extraction note
 
-The initial 68 records were transcribed from A, H, I and selected K entries in the digitised 1906 dictionary. The next 182 records were transcribed or paraphrased from its A–B sections (printed pages 2–12). The next 250 additions were taken from further B and K entries (printed pages 12–21). The latest 250 additions were transcribed or paraphrased from L and M entries (printed pages 108–135). Record-level source locations are stored in `source_location`. Historical definitions and orthography are not presented as contemporary speaker-verified forms.
+The initial 68 records were transcribed from A, H, I and selected K entries in the digitised 1906 dictionary. The next 182 records were transcribed or paraphrased from its A–B sections (printed pages 2–12). The next 250 additions were taken from further B and K entries (printed pages 12–21). The latest 250 additions were transcribed or paraphrased from L entries (printed pages 108–126). Record-level source locations are stored in `source_location`. Historical definitions and orthography are not presented as contemporary speaker-verified forms.
