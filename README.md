@@ -11,15 +11,15 @@ size_categories:
 
 # Khasi Vocabulary and Dictionary Dataset
 
-An expanding, source-attributed Khasi–English lexical resource containing **3,000 historical dictionary records**. It is designed for lexical lookup, vocabulary research, and retrieval support for Khasi language/NLP projects.
+An expanding, source-attributed Khasi–English lexical resource containing **3,218 historical dictionary records**. It is designed for lexical lookup, vocabulary research, and retrieval support for Khasi language/NLP projects.
 
-**This is not a complete or fully speaker-validated modern dictionary.** All 3,000 records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
+**This is not a complete or fully speaker-validated modern dictionary.** All 3,218 records are marked `source_attested_needs_modern_review`; historical attestation does not automatically establish present-day frequency, preferred spelling, or contemporary meaning.
 
 ## Current release
 
-**Release 1.3.0 — 3,000 source-attested records (KVD0001–KVD3000).**
+**Release 1.4.0 — 3,218 source-attested records (KVD0001–KVD3218).**
 
-The latest 250-record expansion, KVD2751–KVD3000, continues from **Thung baji** through **Tynrei**, covering printed pages 219–229 of U. Nissor Singh's 1906 *Khasi-English Dictionary*. OCR uncertainties and transcription differences are retained in record notes. The repository validation report now distinguishes exact repeated written headwords from accent/punctuation-normalised collisions; collisions are not automatically deleted.
+The latest expansion, KVD3001–KVD3218, adds 218 consecutive records from **Tylláí** through **Yngkúid**, covering printed pages 239–247 and completing the main alphabetical sequence of U. Nissor Singh's 1906 *Khasi-English Dictionary*. The subsequent Addenda returns to earlier alphabetic sections and is not included in this main-sequence count. OCR uncertainties and transcription differences are retained in record notes. The validation report distinguishes exact repeated written headwords from accent/punctuation-normalised collisions; collisions are not automatically deleted.
 
 ## Files
 
