@@ -1,55 +1,77 @@
 {
-  "release": "1.3.0",
-  "records_total": 3000,
-  "unique_ids": 3000,
+  "release": "1.4.0",
+  "records_total": 3218,
+  "unique_ids": 3218,
   "duplicate_headwords": [
-    {
-      "headword": "Siar",
-      "records": [
-        "KVD2013",
-        "KVD2014"
-      ],
-      "meanings": [
-        "to sharpen a daw or knife with a small hone; treachery between members of the same clan or house",
-        "gold"
-      ],
-      "assessment": "same written headword with distinct historical meanings; retained"
-    },
     {
       "headword": "Sien",
       "records": [
-        "KVD2043",
-        "KVD2044"
+        {
+          "id": "KVD2043",
+          "meaning": "to adorn; to deck; to put on as a flower"
+        },
+        {
+          "id": "KVD2044",
+          "meaning": "time"
+        }
       ],
-      "meanings": [
-        "to adorn; to deck; to put on as a flower",
-        "time"
-      ],
-      "assessment": "same written headword with distinct historical meanings; retained"
+      "assessment": "same written headword retained; meanings/entry context require source review"
     },
     {
       "headword": "Suit",
       "records": [
-        "KVD2319",
-        "KVD2321"
+        {
+          "id": "KVD2319",
+          "meaning": "to pour as a libation; to gild."
+        },
+        {
+          "id": "KVD2321",
+          "meaning": "to pour some water into the fire in order to put it out."
+        }
       ],
-      "meanings": [
-        "to pour as a libation; to gild.",
-        "to pour some water into the fire in order to put it out."
-      ],
-      "assessment": "same written headword with distinct historical meanings; retained"
+      "assessment": "same written headword retained; meanings/entry context require source review"
     },
     {
       "headword": "Tyngkhúh",
       "records": [
-        "KVD2457",
-        "KVD2975"
+        {
+          "id": "KVD2457",
+          "meaning": "to knock the head against."
+        },
+        {
+          "id": "KVD2975",
+          "meaning": "to hit or get the head knocked against something"
+        }
       ],
-      "meanings": [
-        "to knock the head against.",
-        "to hit or get the head knocked against something"
+      "assessment": "same written headword retained; meanings/entry context require source review"
+    },
+    {
+      "headword": "Tynnad",
+      "records": [
+        {
+          "id": "KVD3032",
+          "meaning": "moderately"
+        },
+        {
+          "id": "KVD3033",
+          "meaning": "pleasant, pretty"
+        }
       ],
-      "assessment": "same written headword with distinct historical meanings; retained"
+      "assessment": "same written headword retained; meanings/entry context require source review"
+    },
+    {
+      "headword": "U",
+      "records": [
+        {
+          "id": "KVD3073",
+          "meaning": "the 19th letter in the Khasi Alphabet"
+        },
+        {
+          "id": "KVD3074",
+          "meaning": "sign of masculine, he, it, an, the"
+        }
+      ],
+      "assessment": "same written headword retained; meanings/entry context require source review"
     }
   ],
   "required_fields_checked": [
@@ -64,16 +86,16 @@
   "examples_added": 0,
   "speaker_verified_records": 0,
   "status_counts": {
-    "source_attested_needs_modern_review": 2500
+    "source_attested_needs_modern_review": 3218
   },
   "latest_batch": {
-    "range": "KVD2751–KVD3000",
-    "count": 250,
-    "headword_start": "Thung baji",
-    "headword_end": "Tyngwoin",
-    "printed_pages": "229–239",
+    "range": "KVD3001–KVD3218",
+    "count": 218,
+    "headword_start": "Tylláí",
+    "headword_end": "Yngkúid",
+    "printed_pages": "239–247",
     "source": "U. Nissor Singh, Khasi-English Dictionary (1906)",
-    "limitations": "250 consecutive separately printed headword records immediately after Thung, ending at Tyngwoin (printed p. 239); the next entry is Tylláí. Internet Archive OCR was compared with page-specific Wikisource transcriptions of the same scan. These are source-attested historical transcriptions, not contemporary speaker validation. Scan images were not independently visually collated; accents and apparent typographical anomalies follow the page transcriptions, with uncertainty noted. Parenthetical contextual prefixes are preserved in notes; braced separately printed variants are retained separately with their shared gloss and label. Embedded examples, imitation phrases, and ñiang-tynkhap within the Tyngkhap entry are not counted. Editorial borrowing symbols are not lexical headword characters."
+    "limitations": "218 consecutive records from the end of the main alphabetical dictionary. The following Addenda returns to earlier alphabetic sections and is excluded; no padding to 250. Compared Internet Archive OCR with page-specific Wikisource transcriptions of the same scan; no independent visual glyph-by-glyph scan collation. OCR uncertainty is noted; all records require contemporary Khasi speaker review."
   },
   "known_limitations": [
     "All records are historical dictionary attestations and need contemporary Khasi speaker review.",
@@ -85,13 +107,15 @@
     "The 34? accent/punctuation-normalised collisions are reported separately and must not be treated as automatic duplicates; review the record-level audit before any removal.",
     "KVD2501–KVD2750 were compared with OCR and page-specific Wikisource transcriptions; direct visual inspection of page images was not available for this batch.",
     "KVD2751–KVD3000 compared with Internet Archive OCR and page-specific Wikisource transcriptions; direct visual page-image verification was not performed for this batch.",
-    "Accent/punctuation-normalised collisions are reported separately and are not automatically deleted."
+    "Accent/punctuation-normalised collisions are reported separately and are not automatically deleted.",
+    "KVD3001–KVD3218 comprise the final 218 consecutive entries of the main alphabetical dictionary (printed pp. 239–247); Addenda is excluded because it returns to earlier alphabetic sections.",
+    "KVD3001–KVD3218 were compared with Internet Archive OCR and page-specific Wikisource transcriptions; scan images were not independently visually collated."
   ],
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "duplicate_audit": {
     "method": "Unicode NFKD; remove combining diacritics; lowercase; replace punctuation with spaces; collapse whitespace.",
-    "normalized_collision_group_count": 50,
-    "records_in_normalized_collision_groups": 103,
+    "normalized_collision_group_count": 49,
+    "records_in_normalized_collision_groups": 99,
     "normalized_collisions": [
       {
         "normalized_headword": "ba",
@@ -199,88 +223,8 @@
         ]
       },
       {
-        "normalized_headword": "len",
+        "normalized_headword": "ʼnam",
         "records": [
-          {
-            "id": "KVD0635",
-            "headword": "Len",
-            "meaning": "v. to deny."
-          },
-          {
-            "id": "KVD0636",
-            "headword": "ʼlen",
-            "meaning": "u, n. ( abbrev. of u thlen), a big snake;"
-          }
-        ]
-      },
-      {
-        "normalized_headword": "li",
-        "records": [
-          {
-            "id": "KVD0663",
-            "headword": "Li",
-            "meaning": "adv. like the smell of a fish (used with iw = smell)."
-          },
-          {
-            "id": "KVD0664",
-            "headword": "ʼli",
-            "meaning": "( abbrev. of dohthli), n. a small fish, (as, ʼli jarang, ʼli siaw, ʼli por)."
-          }
-        ]
-      },
-      {
-        "normalized_headword": "liang",
-        "records": [
-          {
-            "id": "KVD0666",
-            "headword": "Liang",
-            "meaning": "ka, n. side, party."
-          },
-          {
-            "id": "KVD0667",
-            "headword": "ʼliang",
-            "meaning": "( abbrev. of pliang), ka, n. a plate."
-          }
-        ]
-      },
-      {
-        "normalized_headword": "lieng",
-        "records": [
-          {
-            "id": "KVD0681",
-            "headword": "Lieng",
-            "meaning": "ka, n, a boat, a ship, a canoe."
-          },
-          {
-            "id": "KVD0682",
-            "headword": "ʼlieng",
-            "meaning": "( contr. of khlieng), n. a kite."
-          }
-        ]
-      },
-      {
-        "normalized_headword": "lor",
-        "records": [
-          {
-            "id": "KVD0727",
-            "headword": "Lór",
-            "meaning": "ka, n. the surface, external part."
-          },
-          {
-            "id": "KVD0728",
-            "headword": "ʼlor",
-            "meaning": "(suffix)=prematurely (as, kha lor =abortion)."
-          }
-        ]
-      },
-      {
-        "normalized_headword": "nam",
-        "records": [
-          {
-            "id": "KVD0787",
-            "headword": "Nám",
-            "meaning": "ka, n. fame, reputation;— v. to portend (used with \"ka tyngab\"=a crow); to be spoken well of by the people (as, ki la nám baroh ia ka jingbha jong u); to request earnestly, to supplicate (as, u la nám u la ud ka bym lah ba'n ong ha nga haduh ba nga la sngewsynei ia u); tangnám, phr. nominally,"
-          },
           {
             "id": "KVD0788",
             "headword": "ʼnám",
@@ -414,21 +358,6 @@
         ]
       },
       {
-        "normalized_headword": "seh",
-        "records": [
-          {
-            "id": "KVD1651",
-            "headword": "ʼseh",
-            "meaning": "pine-wood"
-          },
-          {
-            "id": "KVD1652",
-            "headword": "Seh",
-            "meaning": "a word used to complete a statement or to soften an expression; as, \"kam long kumta mo seh? ai seh kato ka tari.\""
-          }
-        ]
-      },
-      {
         "normalized_headword": "sngap",
         "records": [
           {
@@ -527,11 +456,6 @@
             "meaning": "to pour as a libation; to gild."
           },
           {
-            "id": "KVD2320",
-            "headword": "ʼsuit",
-            "meaning": "(abbrev. of \"ksuit\"), matter from a sore or wound; pus."
-          },
-          {
             "id": "KVD2321",
             "headword": "Suit",
             "meaning": "to pour some water into the fire in order to put it out."
@@ -600,21 +524,6 @@
             "id": "KVD2975",
             "headword": "Tyngkhúh",
             "meaning": "to hit or get the head knocked against something"
-          }
-        ]
-      },
-      {
-        "normalized_headword": "tang",
-        "records": [
-          {
-            "id": "KVD2464",
-            "headword": "Tang",
-            "meaning": "only; to make a finish of the plaiting of wicker-baskets or nets; to measure or heap up grain as much as a measuring basket can contain and holding one hand to support the grain."
-          },
-          {
-            "id": "KVD2465",
-            "headword": "ʼtang",
-            "meaning": "(abbrev. of \"ktang\"), a pipe."
           }
         ]
       },
@@ -857,22 +766,99 @@
             "meaning": "a mouth"
           }
         ]
-      }
-    ],
-    "exact_written_headword_groups": [
+      },
       {
-        "headword": "Siar",
+        "normalized_headword": "tynnad",
         "records": [
           {
-            "id": "KVD2013",
-            "meaning": "to sharpen a daw or knife with a small hone; treachery between members of the same clan or house"
+            "id": "KVD3032",
+            "headword": "Tynnad",
+            "meaning": "moderately"
           },
           {
-            "id": "KVD2014",
-            "meaning": "gold"
+            "id": "KVD3033",
+            "headword": "Tynnad",
+            "meaning": "pleasant, pretty"
           }
         ]
       },
+      {
+        "normalized_headword": "u",
+        "records": [
+          {
+            "id": "KVD3073",
+            "headword": "U",
+            "meaning": "the 19th letter in the Khasi Alphabet"
+          },
+          {
+            "id": "KVD3074",
+            "headword": "U",
+            "meaning": "sign of masculine, he, it, an, the"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "wai",
+        "records": [
+          {
+            "id": "KVD3151",
+            "headword": "Wái",
+            "meaning": "to finish up, to cease, to bring to a close"
+          },
+          {
+            "id": "KVD3153",
+            "headword": "' wái",
+            "meaning": "an areca nut; a fishing hook"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "war",
+        "records": [
+          {
+            "id": "KVD3180",
+            "headword": "Wár",
+            "meaning": "the people living in the southern low lands of the Khasi and Jaintia Hills"
+          },
+          {
+            "id": "KVD3181",
+            "headword": "Wàr",
+            "meaning": "far behind, spaciously"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "wat",
+        "records": [
+          {
+            "id": "KVD3183",
+            "headword": "Wat",
+            "meaning": "do not, don't; even"
+          },
+          {
+            "id": "KVD3184",
+            "headword": "—wat",
+            "meaning": "times"
+          }
+        ]
+      },
+      {
+        "normalized_headword": "wei",
+        "records": [
+          {
+            "id": "KVD3187",
+            "headword": "Wei",
+            "meaning": "one; since, inasmuch as; to pour"
+          },
+          {
+            "id": "KVD3188",
+            "headword": "' wei",
+            "meaning": "a pool"
+          }
+        ]
+      }
+    ],
+    "exact_written_headword_groups": [
       {
         "headword": "Sien",
         "records": [
@@ -884,7 +870,8 @@
             "id": "KVD2044",
             "meaning": "time"
           }
-        ]
+        ],
+        "assessment": "same written headword retained; meanings/entry context require source review"
       },
       {
         "headword": "Suit",
@@ -897,7 +884,8 @@
             "id": "KVD2321",
             "meaning": "to pour some water into the fire in order to put it out."
           }
-        ]
+        ],
+        "assessment": "same written headword retained; meanings/entry context require source review"
       },
       {
         "headword": "Tyngkhúh",
@@ -910,7 +898,36 @@
             "id": "KVD2975",
             "meaning": "to hit or get the head knocked against something"
           }
-        ]
+        ],
+        "assessment": "same written headword retained; meanings/entry context require source review"
+      },
+      {
+        "headword": "Tynnad",
+        "records": [
+          {
+            "id": "KVD3032",
+            "meaning": "moderately"
+          },
+          {
+            "id": "KVD3033",
+            "meaning": "pleasant, pretty"
+          }
+        ],
+        "assessment": "same written headword retained; meanings/entry context require source review"
+      },
+      {
+        "headword": "U",
+        "records": [
+          {
+            "id": "KVD3073",
+            "meaning": "the 19th letter in the Khasi Alphabet"
+          },
+          {
+            "id": "KVD3074",
+            "meaning": "sign of masculine, he, it, an, the"
+          }
+        ],
+        "assessment": "same written headword retained; meanings/entry context require source review"
       }
     ],
     "same_normalized_headword_and_meaning_groups": [],
